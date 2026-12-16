@@ -1,11 +1,12 @@
 {
-  "builtAt": "2026-12-16T12:12:32.080Z",
+  "builtAt": "2026-12-16T12:43:19.782Z",
   "repo": "kemanscemal-beep/Cef",
-  "sites": 1,
+  "sites": 2,
   "bundles": 0,
   "cloudstreamModules": [
-    "Cat3Movie"
+    "Cat3Movie",
+    "Tizam"
   ],
-  "nuvioProviders": 1,
+  "nuvioProviders": 2,
   "errors": []
 }

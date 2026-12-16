@@ -11,4 +11,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 
 ## Siteler
 - **Cat3Movie** — https://www.cat3movie.club
+- **Tizam** — https://tizam.icu
 

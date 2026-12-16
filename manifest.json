@@ -25,6 +25,28 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "tizam",
+      "name": "Tizam",
+      "description": "tizam.icu — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "Cefko-35",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tizam.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=tizam.icu&sz=128",
+      "contentLanguage": [
+        "ru"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
     }
   ]
 }

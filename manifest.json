@@ -6,9 +6,9 @@
   "scrapers": [
     {
       "id": "pimpbunny",
-      "name": "PimpBunny",
+      "name": "eroticmv.com",
       "description": "eroticmv.com — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "version": "12.0.3",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",

@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=eroticmv.com&sz=128",
-        "fileHash": "sha256-bd986d94b42d3143e97d21c6fe82c55a0666af904a24982262c84ef040122a5f",
+        "fileHash": "sha256-4c4c800007ebe7a19af133c51526ed37223be0e0eb7ce7740381730f87929a50",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132293,
+        "fileSize": 132438,
         "status": 1,
         "language": "en",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12002,
         "internalName": "PimpBunny",
         "description": "PimpBunny (eroticmv.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/PimpBunny.cs3",

@@ -9,6 +9,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
 
-## Siteler (2)
-- sextb.net — https://sextb.net
+## Siteler (1)
 - Tizam — https://tizam.icu

@@ -9,7 +9,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
 
-## Siteler (3)
-- pimpbunny.com — https://pimpbunny.com
+## Siteler (2)
 - SEXTB.NET — https://m.pornoreka.info
 - Tizam — https://tizam.icu

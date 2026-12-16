@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=eroticmv.com&sz=128",
-        "fileHash": "sha256-4c4c800007ebe7a19af133c51526ed37223be0e0eb7ce7740381730f87929a50",
+        "fileHash": "sha256-37c860003570f508d7c37ab86d6d707db62bcf0ba59b8e08df8d1f3b1db76085",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132438,
+        "fileSize": 132503,
         "status": 1,
         "language": "en",
         "authors": [
@@ -14,11 +14,11 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
-        "internalName": "PimpBunny",
-        "description": "PimpBunny (eroticmv.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/PimpBunny.cs3",
-        "name": "PimpBunny"
+        "version": 12004,
+        "internalName": "EroticmvCom",
+        "description": "eroticmv.com (eroticmv.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/EroticmvCom.cs3",
+        "name": "EroticmvCom"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",

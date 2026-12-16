@@ -9,5 +9,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
 
-## Siteler (1)
+## Siteler (2)
 - Tizam — https://tizam.icu
+- Tizam — https://www.analdin.xxx

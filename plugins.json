@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sextb.net&sz=128",
-        "fileHash": "sha256-ea39cb2dc7cdcfa9786bf90b4643107784404c4f89c4e8baf31a5e1667a7bab7",
+        "fileHash": "sha256-ba4abd7c1fab72fca29e5bbf72e151909876f91f7cdef22cd0724823965186b1",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132173,
+        "fileSize": 132170,
         "status": 1,
         "language": "en",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12002,
         "internalName": "SextbNet",
         "description": "sextb.net (sextb.net) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/SextbNet.cs3",

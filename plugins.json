@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tizam.icu&sz=128",
-        "fileHash": "sha256-bd9e577bbec22079179d356cb9ff74a8829795aefa218af771d634fd4960280c",
+        "fileHash": "sha256-c083670827c43cfc2e26b0a2fd02a301a1f9a48f008039c98920393c134bca7a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132865,
+        "fileSize": 132864,
         "status": 1,
         "language": "ru",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12002,
         "internalName": "Tizam",
         "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam.cs3",

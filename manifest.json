@@ -5,6 +5,28 @@
   "author": "Cefko-35",
   "scrapers": [
     {
+      "id": "sextbnet",
+      "name": "SEXTB.NET",
+      "description": "m.pornoreka.info — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "Cefko-35",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/sextbnet.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
+      "contentLanguage": [
+        "ru"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "tizam",
       "name": "Tizam",
       "description": "tizam.icu — Pêvek ile üretildi",

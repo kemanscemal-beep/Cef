@@ -5,28 +5,6 @@
   "author": "Cefko-35",
   "scrapers": [
     {
-      "id": "pimpbunnycom",
-      "name": "pimpbunny.com",
-      "description": "pimpbunny.com — Pêvek ile üretildi",
-      "version": "12.0.3",
-      "author": "Cefko-35",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/pimpbunnycom.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=pimpbunny.com&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "sextbnet",
       "name": "SEXTB.NET",
       "description": "m.pornoreka.info — Pêvek ile üretildi",

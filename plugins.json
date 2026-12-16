@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=pimpbunny.com&sz=128",
-        "fileHash": "sha256-6e0ded507fa33cfc18eb15d548d708ebe6c6028df9d53889c41ee2123a3e69e1",
+        "fileHash": "sha256-3d09ce74186010c8286d3c46f7826c7e9a1995498a4bf5e3fd5a06c9402bb28b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132725,
+        "fileSize": 132729,
         "status": 1,
         "language": "en",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
+        "version": 12003,
         "internalName": "PimpbunnyCom",
         "description": "pimpbunny.com (pimpbunny.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/PimpbunnyCom.cs3",

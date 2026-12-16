@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
+        "fileHash": "sha256-838077ef631dfb84139028666fe7cd0d77b71558c7fff789a03cb3f9e64455f6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 132592,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "SEXTBNET",
+        "description": "SEXTB.NET (m.pornoreka.info) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/SEXTBNET.cs3",
+        "name": "SEXTBNET"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tizam.icu&sz=128",
         "fileHash": "sha256-c083670827c43cfc2e26b0a2fd02a301a1f9a48f008039c98920393c134bca7a",
         "apiVersion": 1,

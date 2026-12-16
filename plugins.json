@@ -19,5 +19,26 @@
         "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam.cs3",
         "name": "Tizam"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=analdin.xxx&sz=128",
+        "fileHash": "sha256-c332d30879ee8f8a773271e4c01389d1989b055b236fe0ec1280845283e07d4b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 132361,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Tizam2",
+        "description": "Tizam (analdin.xxx) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam2.cs3",
+        "name": "Tizam2"
     }
 ]

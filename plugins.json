@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sextb.net&sz=128",
+        "fileHash": "sha256-ea39cb2dc7cdcfa9786bf90b4643107784404c4f89c4e8baf31a5e1667a7bab7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 132173,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "SextbNet",
+        "description": "sextb.net (sextb.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/SextbNet.cs3",
+        "name": "SextbNet"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tizam.icu&sz=128",
         "fileHash": "sha256-c083670827c43cfc2e26b0a2fd02a301a1f9a48f008039c98920393c134bca7a",
         "apiVersion": 1,

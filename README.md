@@ -9,5 +9,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
 
-## Siteler (1)
+## Siteler (2)
 - Cat3Movie — https://www.cat3movie.club
+- Tizam — https://tizam.icu

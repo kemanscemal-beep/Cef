@@ -10,6 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/kemanscemal-be
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
 
 ## Siteler
-- **sextb.net** — https://sextb.net
 - **Tizam** — https://tizam.icu
 

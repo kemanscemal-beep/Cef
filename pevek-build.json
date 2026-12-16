@@ -1,12 +1,11 @@
 {
-  "builtAt": "2026-12-16T13:39:38.787Z",
+  "builtAt": "2026-12-16T13:40:07.923Z",
   "repo": "kemanscemal-beep/Cef",
-  "sites": 2,
+  "sites": 1,
   "bundles": 0,
   "cloudstreamModules": [
-    "SextbNet",
     "Tizam"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 1,
   "errors": []
 }

@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=pimpbunny.com&sz=128",
+        "fileHash": "sha256-6e0ded507fa33cfc18eb15d548d708ebe6c6028df9d53889c41ee2123a3e69e1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 132725,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "PimpbunnyCom",
+        "description": "pimpbunny.com (pimpbunny.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/PimpbunnyCom.cs3",
+        "name": "PimpbunnyCom"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-838077ef631dfb84139028666fe7cd0d77b71558c7fff789a03cb3f9e64455f6",
         "apiVersion": 1,

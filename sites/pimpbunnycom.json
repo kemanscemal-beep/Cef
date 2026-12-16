@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?query={query}",
@@ -84,7 +84,17 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "xvacdn77.sivycafybemude.com",
+      "video.sacdnssedge.com",
+      "edge-hls.growcdnssedge.com",
+      "media-hls.growcdnssedge.com",
+      "sivycafybemude.com",
+      "go.greentrafsa.com",
+      "fonts.googleapis.com",
+      "go.razenipitavipa.com",
+      "static-proxy.strpst.com"
+    ],
     "ajax": []
   },
   "nuvio": {

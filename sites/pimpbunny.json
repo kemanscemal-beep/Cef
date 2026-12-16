@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/wp-json/wp/v2/search?search={query}&per_page=20",
@@ -53,7 +53,16 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "z6v2p9a8.bkcdn.net",
+      "data.eroticmvs.com",
+      "n2j9y0x0.bxcdn.net",
+      "youtube.com",
+      "tsyndicate.com",
+      "go.gasipedibexide.com",
+      "fonts.googleapis.com",
+      "scripts.eroticmv.com"
+    ],
     "ajax": []
   },
   "nuvio": {

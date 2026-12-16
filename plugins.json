@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=eroticmv.com&sz=128",
+        "fileHash": "sha256-b25ff253b43656ef9be240ea4b5f8ea284bb6592444dff552b13cb8ad80cc2e5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 132379,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "EroticMovies",
+        "description": "Erotic Movies (eroticmv.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/EroticMovies.cs3",
+        "name": "EroticMovies"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-838077ef631dfb84139028666fe7cd0d77b71558c7fff789a03cb3f9e64455f6",
         "apiVersion": 1,

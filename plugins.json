@@ -1,26 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=cat3movie.club&sz=128",
-        "fileHash": "sha256-3dcb46808169a86d0cf07f58357780dd604867408ceec2a477c3c07ce690014f",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132346,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 12006,
-        "internalName": "Cat3Movie",
-        "description": "Cat3Movie (cat3movie.club) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Cat3Movie.cs3",
-        "name": "Cat3Movie"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tizam.icu&sz=128",
         "fileHash": "sha256-c083670827c43cfc2e26b0a2fd02a301a1f9a48f008039c98920393c134bca7a",
         "apiVersion": 1,

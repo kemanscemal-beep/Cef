@@ -10,6 +10,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
 
 ## Siteler (3)
-- PimpBunny — https://eroticmv.com
+- eroticmv.com — https://eroticmv.com
 - SEXTB.NET — https://m.pornoreka.info
 - Tizam — https://tizam.icu

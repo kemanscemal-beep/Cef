@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "pimpbunny",
-  "name": "PimpBunny",
+  "name": "eroticmv.com",
   "mainUrl": "https://eroticmv.com",
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/wp-json/wp/v2/search?search={query}&per_page=20",

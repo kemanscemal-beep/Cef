@@ -11,5 +11,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 
 ## Siteler
 - **Tizam** — https://tizam.icu
-- **Tizam** — https://www.analdin.xxx
 

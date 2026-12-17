@@ -21,27 +21,6 @@
         "name": "ErotikaLordfilm"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=holedk.com&sz=128",
-        "fileHash": "sha256-189b33c536d2417a5b7e7376914fd8b805e9f9932be5f42041c553e5cf9a2c9b",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331311,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28002,
-        "internalName": "Holedk",
-        "description": "Holedk (holedk.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Holedk.cs3",
-        "name": "Holedk"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=xxx.izvrata.net&sz=128",
         "fileHash": "sha256-a6064750787844f65f48ff727f1bac274327783df433cd0c3972eab2dcd9b718",
         "apiVersion": 1,

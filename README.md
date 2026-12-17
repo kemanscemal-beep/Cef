@@ -9,6 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/cef/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
+- NSM — https://nsm.eroboom.pw
 - SEXTB.NET — https://m.pornoreka.info
 - Tizam — https://tizam.icu

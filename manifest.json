@@ -5,10 +5,32 @@
   "author": "Cefko-35",
   "scrapers": [
     {
+      "id": "123movies",
+      "name": "123Movies",
+      "description": "123moviess.bet — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "Cefko-35",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/123movies.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=123moviess.bet&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "erotikalordfilm",
       "name": "Erotika-lordfilm",
       "description": "erotika-lordfilm.ru — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.2",
+      "version": "28.0.2",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",
@@ -30,7 +52,7 @@
       "id": "izvratanet",
       "name": "izvrata.net",
       "description": "xxx.izvrata.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.2",
+      "version": "28.0.2",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",
@@ -52,7 +74,7 @@
       "id": "sextbnet",
       "name": "SEXTB.NET",
       "description": "m.pornoreka.info — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.2",
+      "version": "28.0.2",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",
@@ -74,7 +96,7 @@
       "id": "tizam",
       "name": "Tizam",
       "description": "tizam.icu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.2",
+      "version": "28.0.2",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",

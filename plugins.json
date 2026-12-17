@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=erotika-lordfilm.ru&sz=128",
-        "fileHash": "sha256-27e7b473c15d6459a0038d8a2f4be258c0044c1803556b9560a4522c2614113d",
+        "fileHash": "sha256-dccc7f0934e7940b96443cda82d314acb305453d1d671cff822dfbc54231840d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 291425,
+        "fileSize": 291516,
         "status": 1,
         "language": "ru",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 23001,
+        "version": 23002,
         "internalName": "ErotikaLordfilm",
         "description": "Erotika-lordfilm (erotika-lordfilm.ru) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/ErotikaLordfilm.cs3",

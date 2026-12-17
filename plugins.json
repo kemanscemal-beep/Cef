@@ -1,47 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=erotika-lordfilm.ru&sz=128",
-        "fileHash": "sha256-706504e383bf9a53868a883751efcff2ee564ebfe4bb4dbb33a4970feb01f730",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331448,
-        "status": 1,
-        "language": "ru",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28002,
-        "internalName": "ErotikaLordfilm",
-        "description": "Erotika-lordfilm (erotika-lordfilm.ru) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/ErotikaLordfilm.cs3",
-        "name": "ErotikaLordfilm"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=xxx.izvrata.net&sz=128",
-        "fileHash": "sha256-a6064750787844f65f48ff727f1bac274327783df433cd0c3972eab2dcd9b718",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331682,
-        "status": 1,
-        "language": "ru",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28002,
-        "internalName": "IzvrataNet",
-        "description": "izvrata.net (xxx.izvrata.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/IzvrataNet.cs3",
-        "name": "IzvrataNet"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-080dc4df2632acea53359bb8df24ccffa766ad4fe6cecc2d10235df69c5264f8",
         "apiVersion": 1,

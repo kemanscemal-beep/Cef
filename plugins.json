@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=xxx.izvrata.net&sz=128",
+        "fileHash": "sha256-45be90bb9f7ba504de8b3b9ecc2aad01bab9dc6cdf919edf40860369b259e45f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 291702,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "IzvrataNet",
+        "description": "izvrata.net (xxx.izvrata.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/IzvrataNet.cs3",
+        "name": "IzvrataNet"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-ea4f0ef8b1d3f4db138a0a5d034bd85e13eb1bdf8b1c3f9c48d79cee3ecd2769",
         "apiVersion": 1,

@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=rv.pornohdx.store&sz=128",
-        "fileHash": "sha256-0a25de527cbd72b8d976ad3b63cf2fcb66790ed97cb3e3498d4806e2513f503c",
+        "fileHash": "sha256-a2fb2addefce500f001dad49517a86b7b8aced953b7b0a72c3d4ba53655f2449",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 291310,
+        "fileSize": 291372,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 23002,
+        "version": 23004,
         "internalName": "RV",
         "description": "RV (rv.pornohdx.store) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/RV.cs3",

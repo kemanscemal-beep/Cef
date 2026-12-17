@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/?q={query}",
@@ -68,10 +68,16 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "cdn.lotory.top",
+      "r-10-2-7-58-2439.u000009.eu.awmcdn.net",
+      "fonts.googleapis.com",
+      "counter.yadro.ru",
+      "octo25.me"
+    ],
     "ajax": [],
-    "prefer": [],
-    "only": false,
+    "prefer": ["r-10-2-7-58-2439.u000009.eu.awmcdn.net"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null

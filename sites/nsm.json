@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/erotika/ || {mainUrl}/novinki/ || {mainUrl}/video/",
@@ -87,8 +87,8 @@
       "video5.tizam.cc"
     ],
     "ajax": [],
-    "prefer": ["tizam.cc", "video5.tizam.cc"],
-    "only": false,
+    "prefer": ["tizam.cc", "video4.tizam.cc"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null

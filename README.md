@@ -3,13 +3,12 @@
 Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; GitHub Actions her değişiklikte CloudStream ve Nuvio eklentilerini `builds` dalına derler.
 
 ## CloudStream
-- Depo: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/repo.json`
-- Tek dokunuş: [cloudstreamrepo://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/repo.json](cloudstreamrepo://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/repo.json)
+- Depo: `https://raw.githubusercontent.com/kemanscemal-beep/cef/builds/repo.json`
+- Tek dokunuş: [cloudstreamrepo://raw.githubusercontent.com/kemanscemal-beep/cef/builds/repo.json](cloudstreamrepo://raw.githubusercontent.com/kemanscemal-beep/cef/builds/repo.json)
 
 ## Nuvio
-- Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
+- Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/cef/builds/manifest.json`
 
-## Siteler (3)
-- Erotic Movies — https://eroticmv.com
+## Siteler (2)
 - SEXTB.NET — https://m.pornoreka.info
 - Tizam — https://tizam.icu

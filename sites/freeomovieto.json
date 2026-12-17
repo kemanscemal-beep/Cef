@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -104,7 +104,13 @@
       "myvidplay.com",
       "c.adsco.re",
       "fj173o.cloudatacdn.com",
-      "playmogo.com"
+      "playmogo.com",
+      "iy1049rt.cloudatacdn.com",
+      "usercontent-media-cdn-w6d2qikereg8a9szdtsz.latencywriter-uplink.com",
+      "voe.sx",
+      "allisonargueworker.com",
+      "cs-server-s2s.yellowblue.io",
+      "cs-rtb.minutemedia-prebid.com"
     ],
     "ajax": [],
     "prefer": ["z6v2p9a8.bkcdn.net"],

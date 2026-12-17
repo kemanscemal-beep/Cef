@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/most-popular/ || {mainUrl}/the-best/ || {mainUrl}/live-stream/ || {mainUrl}/best-models/",
@@ -85,8 +85,8 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": [],
-    "only": false,
+    "prefer": ["cp3.cdnservise.com"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null

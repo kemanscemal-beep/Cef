@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=nsm.eroboom.pw&sz=128",
-        "fileHash": "sha256-1bba837ec4dc31e6d5c03de66ffc08ff74740b97621d5c04001b57913c41305b",
+        "fileHash": "sha256-51efd5ee1572a143c73f692cc70eab6eaa1c50a7b77c50ab6f4d9658ec3f3826",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 291177,
+        "fileSize": 291296,
         "status": 1,
         "language": "ru",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 23001,
+        "version": 23004,
         "internalName": "NSM",
         "description": "NSM (nsm.eroboom.pw) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/NSM.cs3",

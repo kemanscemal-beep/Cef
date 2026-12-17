@@ -10,8 +10,6 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/kemanscemal-be
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
 
 ## Siteler
-- **Erokrad** — https://erokrad.cc
-- **RV** — https://rv.pornohdx.store
 - **SEXTB.NET** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu
 

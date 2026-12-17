@@ -11,7 +11,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 
 ## Siteler
 - **Erotika-lordfilm** — https://erotika-lordfilm.ru
-- **Freeomovie.to** — https://www.freeomovie.to
 - **izvrata.net** — https://xxx.izvrata.net
 - **SEXTB.NET** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu

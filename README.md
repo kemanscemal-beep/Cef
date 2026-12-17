@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 
 ## Siteler
 - **izvrata.net** — https://xxx.izvrata.net
+- **M1** — https://m1.sosalkino.fit
 - **SEXTB.NET** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu
 

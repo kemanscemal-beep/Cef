@@ -42,27 +42,6 @@
         "name": "IzvrataNet"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=123moviess.bet&sz=128",
-        "fileHash": "sha256-8fb021a8eea20d9d4f01458993f072d58469f880205d427e8b322a220b0bf7ba",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331627,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28009,
-        "internalName": "P123Movies",
-        "description": "123Movies (123moviess.bet) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/P123Movies.cs3",
-        "name": "P123Movies"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-080dc4df2632acea53359bb8df24ccffa766ad4fe6cecc2d10235df69c5264f8",
         "apiVersion": 1,

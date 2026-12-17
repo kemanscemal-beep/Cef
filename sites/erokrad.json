@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
@@ -65,8 +65,8 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": [],
-    "only": false,
+    "prefer": ["bysetayico.com", "embedorigin.cc"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null

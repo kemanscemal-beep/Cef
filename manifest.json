@@ -5,6 +5,28 @@
   "author": "Cefko-35",
   "scrapers": [
     {
+      "id": "erotikalordfilm",
+      "name": "Erotika-lordfilm",
+      "description": "erotika-lordfilm.ru — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "Cefko-35",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/erotikalordfilm.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=erotika-lordfilm.ru&sz=128",
+      "contentLanguage": [
+        "ru"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "izvratanet",
       "name": "izvrata.net",
       "description": "xxx.izvrata.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",

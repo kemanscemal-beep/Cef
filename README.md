@@ -9,7 +9,8 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/cef/builds/manifest.json`
 
-## Siteler (3)
+## Siteler (4)
 - Erokrad — https://erokrad.cc
+- RV — https://rv.pornohdx.store
 - SEXTB.NET — https://m.pornoreka.info
 - Tizam — https://tizam.icu

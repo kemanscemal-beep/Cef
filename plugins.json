@@ -43,10 +43,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=123moviess.bet&sz=128",
-        "fileHash": "sha256-274c1e034d7627e837dd2c4bb18495e304a6e1ba0f200c4bec70034fd1b6b33d",
+        "fileHash": "sha256-f81af2f2d6d362f64eb8dbe33063754aa570ded6649bf9ca1f6ac1adc764ef2a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331598,
+        "fileSize": 331607,
         "status": 1,
         "language": "en",
         "authors": [
@@ -56,7 +56,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28002,
+        "version": 28005,
         "internalName": "P123Movies",
         "description": "123Movies (123moviess.bet) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/P123Movies.cs3",

@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/wp-json/wp/v2/search?search={query}&per_page=20",
@@ -63,7 +63,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["e1-72-f3-r402.userplay.live", "anabiosis-as.stravers.live"],
     "ajax": [],
     "prefer": [],
     "only": false,

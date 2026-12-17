@@ -21,27 +21,6 @@
         "name": "ErotikaLordfilm"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=freeomovie.to&sz=128",
-        "fileHash": "sha256-15f87099383e070cc5a060c4fbec902851f514ac6d51e9e32e63128ff812c553",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331740,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28003,
-        "internalName": "FreeomovieTo",
-        "description": "Freeomovie.to (freeomovie.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/FreeomovieTo.cs3",
-        "name": "FreeomovieTo"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=xxx.izvrata.net&sz=128",
         "fileHash": "sha256-a6064750787844f65f48ff727f1bac274327783df433cd0c3972eab2dcd9b718",
         "apiVersion": 1,

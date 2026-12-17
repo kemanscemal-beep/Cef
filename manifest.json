@@ -1,36 +1,14 @@
 {
   "name": "Pêvek  Deneme",
-  "version": "2026.12.16",
-  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "version": "2026.12.17",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "Cefko-35",
   "scrapers": [
     {
-      "id": "eroticmovies",
-      "name": "Erotic Movies",
-      "description": "eroticmv.com — Pêvek ile üretildi",
-      "version": "12.0.1",
-      "author": "Cefko-35",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/eroticmovies.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=eroticmv.com&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "sextbnet",
       "name": "SEXTB.NET",
-      "description": "m.pornoreka.info — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "description": "m.pornoreka.info — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",
@@ -51,8 +29,8 @@
     {
       "id": "tizam",
       "name": "Tizam",
-      "description": "tizam.icu — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "description": "tizam.icu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",

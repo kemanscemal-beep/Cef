@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/erotika/ || {mainUrl}/novinki/ || {mainUrl}/video/",
@@ -78,9 +78,15 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "tizam.cc",
+      "video4.tizam.cc",
+      "cs09.roomgome.com",
+      "platform.twitter.com",
+      "syndication.twitter.com"
+    ],
     "ajax": [],
-    "prefer": [],
+    "prefer": ["tizam.cc", "video4.tizam.cc"],
     "only": false,
     "headers": null,
     "chain": null,

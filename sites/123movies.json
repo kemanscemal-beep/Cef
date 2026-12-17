@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 6,
+  "version": 7,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/{query}/",
@@ -106,8 +106,8 @@
       "tags.crwdcntrl.net"
     ],
     "ajax": [],
-    "prefer": ["cinesrc.st"],
-    "only": false,
+    "prefer": ["cinesrc.st", "vidsrc.me"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null

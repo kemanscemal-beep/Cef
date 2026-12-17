@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=erotika-lordfilm.ru&sz=128",
+        "fileHash": "sha256-27e7b473c15d6459a0038d8a2f4be258c0044c1803556b9560a4522c2614113d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 291425,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "ErotikaLordfilm",
+        "description": "Erotika-lordfilm (erotika-lordfilm.ru) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/ErotikaLordfilm.cs3",
+        "name": "ErotikaLordfilm"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=xxx.izvrata.net&sz=128",
         "fileHash": "sha256-ea3a91819f619076d2709801978b2bc08d467a7c9c4fb1a25f43001d4421de1c",
         "apiVersion": 1,

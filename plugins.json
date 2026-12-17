@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m1.sosalkino.fit&sz=128",
-        "fileHash": "sha256-ccc37647ead560a90233c0b7b25ee49ff53a545f7d8a737c084a7395432679e7",
+        "fileHash": "sha256-3674473360456b4bf387a339bcbae9fd74a242de3ac9c025b7f5eea2160df214",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 291068,
+        "fileSize": 291242,
         "status": 1,
         "language": "ru",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 23001,
+        "version": 23002,
         "internalName": "M1",
         "description": "M1 (m1.sosalkino.fit) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/M1.cs3",

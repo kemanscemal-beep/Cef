@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=erokrad.cc&sz=128",
+        "fileHash": "sha256-fd11e57baf4a375cac44e327bf800a409d6e938bcfcd7a78b30357cb347f1d23",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 291319,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "Erokrad",
+        "description": "Erokrad (erokrad.cc) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Erokrad.cs3",
+        "name": "Erokrad"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-ea4f0ef8b1d3f4db138a0a5d034bd85e13eb1bdf8b1c3f9c48d79cee3ecd2769",
         "apiVersion": 1,

@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=xxx.izvrata.net&sz=128",
-        "fileHash": "sha256-45be90bb9f7ba504de8b3b9ecc2aad01bab9dc6cdf919edf40860369b259e45f",
+        "fileHash": "sha256-ea3a91819f619076d2709801978b2bc08d467a7c9c4fb1a25f43001d4421de1c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 291702,
+        "fileSize": 291790,
         "status": 1,
         "language": "ru",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 23001,
+        "version": 23002,
         "internalName": "IzvrataNet",
         "description": "izvrata.net (xxx.izvrata.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/IzvrataNet.cs3",

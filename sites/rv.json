@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/most-popular/ || {mainUrl}/the-best/ || {mainUrl}/live-stream/ || {mainUrl}/best-models/",
@@ -83,9 +83,14 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "cp4.cdnservise.com",
+      "tsvideo.sacdnssedge.com",
+      "tsyndicate.com",
+      "vtrk-auc86.com"
+    ],
     "ajax": [],
-    "prefer": ["cp3.cdnservise.com"],
+    "prefer": ["tsyndicate.com"],
     "only": true,
     "headers": null,
     "chain": null,

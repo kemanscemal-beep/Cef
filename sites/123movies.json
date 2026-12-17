@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 5,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/{query}/",
@@ -102,7 +102,8 @@
       "lightspeed.st",
       "youtube.com",
       "cinesrc.st",
-      "nebula.bright67.online"
+      "nebula.bright67.online",
+      "tags.crwdcntrl.net"
     ],
     "ajax": [],
     "prefer": ["cinesrc.st"],

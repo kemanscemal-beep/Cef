@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=holedk.com&sz=128",
-        "fileHash": "sha256-8f986f6d41858bbef4dc3732c34d134097c10ea479e5df6d2a727fc77cad0224",
+        "fileHash": "sha256-189b33c536d2417a5b7e7376914fd8b805e9f9932be5f42041c553e5cf9a2c9b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331290,
+        "fileSize": 331311,
         "status": 1,
         "language": "en",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28001,
+        "version": 28002,
         "internalName": "Holedk",
         "description": "Holedk (holedk.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Holedk.cs3",

@@ -13,6 +13,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 - **Erokrad** — https://erokrad.cc
 - **RV** — https://rv.pornohdx.store
 - **SEXTB.NET** — https://m.pornoreka.info
-- **M** — https://m.xmovix.net
 - **Tizam** — https://tizam.icu
 

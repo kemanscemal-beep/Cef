@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/latest/?page={page} || {mainUrl}/movies/?page={page} || {mainUrl}/category/asian-erotic-movies/?page={page} || {mainUrl}/category/celebrity-erotic-movies || {mainUrl}/category/classic-and-vintage/?page={page} || {mainUrl}/category/erotic-thriller-movies || {mainUrl}/category/nude-movies/?page={page}",
@@ -105,8 +105,8 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": [],
-    "only": false,
+    "prefer": ["player.abyssplayer.com"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null

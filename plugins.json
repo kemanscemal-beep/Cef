@@ -1,31 +1,10 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=eroticmv.com&sz=128",
-        "fileHash": "sha256-b25ff253b43656ef9be240ea4b5f8ea284bb6592444dff552b13cb8ad80cc2e5",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132379,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 12001,
-        "internalName": "EroticMovies",
-        "description": "Erotic Movies (eroticmv.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/EroticMovies.cs3",
-        "name": "EroticMovies"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
-        "fileHash": "sha256-838077ef631dfb84139028666fe7cd0d77b71558c7fff789a03cb3f9e64455f6",
+        "fileHash": "sha256-ea4f0ef8b1d3f4db138a0a5d034bd85e13eb1bdf8b1c3f9c48d79cee3ecd2769",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132592,
+        "fileSize": 291523,
         "status": 1,
         "language": "ru",
         "authors": [
@@ -35,18 +14,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
+        "version": 23002,
         "internalName": "SEXTBNET",
-        "description": "SEXTB.NET (m.pornoreka.info) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "SEXTB.NET (m.pornoreka.info) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/SEXTBNET.cs3",
         "name": "SEXTBNET"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tizam.icu&sz=128",
-        "fileHash": "sha256-c083670827c43cfc2e26b0a2fd02a301a1f9a48f008039c98920393c134bca7a",
+        "fileHash": "sha256-34889f0b76c389ef8dc5f202a65080d78672406e7e40a2887dc028e976995515",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 132864,
+        "fileSize": 291803,
         "status": 1,
         "language": "ru",
         "authors": [
@@ -56,9 +35,9 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
+        "version": 23002,
         "internalName": "Tizam",
-        "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam.cs3",
         "name": "Tizam"
     }

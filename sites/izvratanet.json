@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
@@ -93,10 +93,16 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "z6v2p9a8.bkcdn.net",
+      "cdn.fluidplayer.com",
+      "galleryn2.vcmdiawe.com",
+      "izvrata.net",
+      "dl1.izvrata.net"
+    ],
     "ajax": [],
-    "prefer": [],
-    "only": false,
+    "prefer": ["dl1.izvrata.net"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null

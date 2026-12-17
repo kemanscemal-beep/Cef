@@ -21,6 +21,27 @@
         "name": "Erokrad"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=m.xmovix.net&sz=128",
+        "fileHash": "sha256-b5b3ab5952eb85394be05f285c32d61de558d94303e57f9d9f9fa6713a9974f4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 291436,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "M",
+        "description": "M (m.xmovix.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/M.cs3",
+        "name": "M"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=rv.pornohdx.store&sz=128",
         "fileHash": "sha256-a2fb2addefce500f001dad49517a86b7b8aced953b7b0a72c3d4ba53655f2449",
         "apiVersion": 1,

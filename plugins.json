@@ -64,10 +64,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tnaflix.com&sz=128",
-        "fileHash": "sha256-38f241ec5ffbc46a84f899e4bc3ad18d09baff25b16356fea5646d630542cbce",
+        "fileHash": "sha256-a5987611123a28921c41b3fde8a8cf278bf9a30db80dfb01b8406209652270ce",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331479,
+        "fileSize": 331491,
         "status": 1,
         "language": "en",
         "authors": [
@@ -77,7 +77,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28002,
+        "version": 28003,
         "internalName": "TNAFLIXCOM",
         "description": "TNAFLIX.COM (tnaflix.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/TNAFLIXCOM.cs3",

@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/en/search?term={query}&scenesSB=1&filmsSB=1&studiosSB=1&actorsSB=1",
@@ -103,9 +103,14 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "lv.sujcloud.com",
+      "seed006.sujcloud.com",
+      "n2j9y0x0.bxcdn.net",
+      "seed005.sujcloud.com"
+    ],
     "ajax": [],
-    "prefer": [],
+    "prefer": ["lv.sujcloud.com", "seed005.sujcloud.com", "seed006.sujcloud.com"],
     "only": false,
     "headers": null,
     "chain": null,

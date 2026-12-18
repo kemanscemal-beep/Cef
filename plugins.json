@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.suj.mobi&sz=128",
-        "fileHash": "sha256-ee9f5773fad1b705058603e45c496864e37d72e5e6c1cf212c89be8613e8f675",
+        "fileHash": "sha256-185fb984e228adb47175ec7aaa9c25a691b8abce0ce26603c4e96338e442a7c3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331273,
+        "fileSize": 331392,
         "status": 1,
         "language": "en",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28001,
+        "version": 28002,
         "internalName": "M",
         "description": "M (m.suj.mobi) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/M.cs3",

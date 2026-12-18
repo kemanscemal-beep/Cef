@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=allclassic.porn&sz=128",
+        "fileHash": "sha256-250a524d2c184254bf993d33a14d8498c7cfe950a9d752519d28884c7f3f38a8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 331686,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "AllClassicPorn",
+        "description": "AllClassic.porn (allclassic.porn) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/AllClassicPorn.cs3",
+        "name": "AllClassicPorn"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-080dc4df2632acea53359bb8df24ccffa766ad4fe6cecc2d10235df69c5264f8",
         "apiVersion": 1,

@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/{query}",
@@ -90,7 +90,7 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": [],
+    "prefer": ["fulleroticmovies.net"],
     "only": false,
     "headers": null,
     "chain": null,

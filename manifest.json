@@ -27,28 +27,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "freeomovieto",
-      "name": "Freeomovie.to",
-      "description": "freeomovie.to — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.3",
-      "author": "Cefko-35",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/freeomovieto.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=freeomovie.to&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "fullxcinema",
       "name": "fullxcinema",
       "description": "fullxcinema.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",

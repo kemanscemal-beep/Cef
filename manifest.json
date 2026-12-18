@@ -69,6 +69,28 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "tnaflixcom",
+      "name": "TNAFLIX.COM",
+      "description": "tnaflix.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "Cefko-35",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tnaflixcom.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=tnaflix.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
     }
   ]
 }

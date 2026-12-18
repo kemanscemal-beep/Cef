@@ -61,26 +61,5 @@
         "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam.cs3",
         "name": "Tizam"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=tnaflix.com&sz=128",
-        "fileHash": "sha256-804d2ac81b0535043a65635e9e1305ac1f8bc92150d9233933b3292e9fe213c0",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331548,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28004,
-        "internalName": "TNAFLIXCOM",
-        "description": "TNAFLIX.COM (tnaflix.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/TNAFLIXCOM.cs3",
-        "name": "TNAFLIXCOM"
     }
 ]

@@ -49,28 +49,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "site77",
-      "name": "M",
-      "description": "m.suj.mobi — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.3",
-      "author": "Cefko-35",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/site77.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=m.suj.mobi&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "tizam",
       "name": "Tizam",
       "description": "tizam.icu — Pêvek ile üretildi · Pêvek ile yapılmıştır",

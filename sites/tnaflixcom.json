@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/galleries/?page={page} || {mainUrl}/de || {mainUrl}/fr || {mainUrl}/es",
@@ -88,10 +88,10 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["sl187.tnaflix.com", "cdnl.tnaflix.com", "z6v2p9a8.bkcdn.net"],
     "ajax": [],
-    "prefer": ["cdnl.tnaflix.com"],
-    "only": true,
+    "prefer": ["cdnl.tnaflix.com", "sl187.tnaflix.com"],
+    "only": false,
     "headers": null,
     "chain": null,
     "chainPage": null

@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=freeomovie.to&sz=128",
-        "fileHash": "sha256-85502fe27275c1458170438aa9e37d551532be864f359b206dce0d4537af543e",
+        "fileHash": "sha256-67c9838c2796e76fee13e5d7e1a5448c331c111263158ff2c1b40616760152ab",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331526,
+        "fileSize": 331568,
         "status": 1,
         "language": "en",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28001,
+        "version": 28002,
         "internalName": "FreeomovieTo",
         "description": "Freeomovie.to (freeomovie.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/FreeomovieTo.cs3",

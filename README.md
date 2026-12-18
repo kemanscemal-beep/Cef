@@ -12,7 +12,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 ## Siteler
 - **AllClassic.porn** — https://allclassic.porn
 - **Freeomovie.to** — https://www.freeomovie.to
-- **OK.ru** — https://ok.ru
 - **SEXTB.NET** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu
 

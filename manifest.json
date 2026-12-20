@@ -71,28 +71,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "upornia",
-      "name": "Upornia",
-      "description": "upornia.tube — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.1",
-      "author": "Cefko-35",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/upornia.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=upornia.tube&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "vkfilmizlehd",
       "name": "Vkfilmizlehd",
       "description": "vkfilmizlehd.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",

@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/{query}/",
@@ -101,7 +101,8 @@
       "streams.vcmdiawe.com",
       "a.adtng.com",
       "kaira18.com",
-      "crt.livesex.com"
+      "crt.livesex.com",
+      "ip396432524.ahcdn.com"
     ],
     "ajax": [],
     "prefer": ["a.adtng.com", "ht-cdn2.adtng.com", "htl-cdn.adtng.com"],

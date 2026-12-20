@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "pornsnow",
+  "name": "PornSnow",
+  "mainUrl": "https://pornsnow.net",
+  "lang": "en",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/ || {mainUrl}/wife/ || {mainUrl}/old-young/ || {mainUrl}/mom/ || {mainUrl}/grannies/ || {mainUrl}/bbw/ || {mainUrl}/milfs/ || {mainUrl}/amateur/",
+    "method": "GET",
+    "body": null,
+    "item": "a.th",
+    "title": "img@alt || a@text || @text",
+    "href": "@href",
+    "poster": "img@data-original || img@src",
+    "year": null,
+    "base": null,
+    "itemUrl": null,
+    "jsonVar": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": null
+    },
+    {
+      "name": "Mature Wife",
+      "url": "{mainUrl}/wife/",
+      "item": null
+    },
+    {
+      "name": "Incest porn",
+      "url": "{mainUrl}/old-young/",
+      "item": null
+    },
+    {
+      "name": "Mom Porn and 50 year olds",
+      "url": "{mainUrl}/mom/",
+      "item": null
+    },
+    {
+      "name": "Grandmothers",
+      "url": "{mainUrl}/grannies/",
+      "item": null
+    },
+    {
+      "name": "Mature BBW",
+      "url": "{mainUrl}/bbw/",
+      "item": null
+    },
+    {
+      "name": "Milfs and 40 year old",
+      "url": "{mainUrl}/milfs/",
+      "item": null
+    },
+    {
+      "name": "Amateur porn",
+      "url": "{mainUrl}/amateur/",
+      "item": null
+    },
+    {
+      "name": "British porn",
+      "url": "{mainUrl}/british/",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "h1@text || .title h1@text || title@text",
+    "poster": null,
+    "plot": "meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "url": null,
+    "recommendations": {
+      "item": "a.th",
+      "title": "img@alt || a@text || @text",
+      "href": "@href",
+      "poster": "img@data-original || img@src"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": [],
+    "prefer": [],
+    "only": false,
+    "headers": null,
+    "chain": null,
+    "chainPage": null
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null,
+  "m3u": null
+}

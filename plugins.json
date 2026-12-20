@@ -22,6 +22,27 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
+        "fileHash": "sha256-81040cd7836d769eebec4d6f30f628cd2f90ed886d5a2c7767a7874387de71a5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 331127,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28002,
+        "internalName": "M",
+        "description": "M (m.pornoreka.info) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/M.cs3",
+        "name": "M"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-080dc4df2632acea53359bb8df24ccffa766ad4fe6cecc2d10235df69c5264f8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",

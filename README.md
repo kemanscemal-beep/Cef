@@ -11,7 +11,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 
 ## Siteler
 - **AllClassic.porn** — https://allclassic.porn
-- **PornSnow** — https://pornsnow.net
 - **SEXTB.NET** — https://m.pornoreka.info
 - **M** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu

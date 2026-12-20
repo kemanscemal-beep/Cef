@@ -15,4 +15,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 - **SEXTB.NET** — https://m.pornoreka.info
 - **M** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu
+- **Upornia** — https://upornia.tube
 

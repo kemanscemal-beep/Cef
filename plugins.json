@@ -21,27 +21,6 @@
         "name": "AllClassicPorn"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=analdin.com&sz=128",
-        "fileHash": "sha256-4f51aa5a0f6a48dd397c1968c57d36a44b7c69e5d96952666079c492e9b0eb23",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331518,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28003,
-        "internalName": "Analdin",
-        "description": "Analdin (analdin.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Analdin.cs3",
-        "name": "Analdin"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-81040cd7836d769eebec4d6f30f628cd2f90ed886d5a2c7767a7874387de71a5",
         "apiVersion": 1,
@@ -61,6 +40,27 @@
         "description": "M (m.pornoreka.info) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/M.cs3",
         "name": "M"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=m.drtuber.mobi&sz=128",
+        "fileHash": "sha256-6f0a9b7e16f87306121da3c2edb0d842c482cc52af00ebe83933520cc8890ca4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 331041,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28002,
+        "internalName": "M2",
+        "description": "M 2 (m.drtuber.mobi) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/M2.cs3",
+        "name": "M2"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
@@ -103,5 +103,26 @@
         "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam.cs3",
         "name": "Tizam"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=upornia.tube&sz=128",
+        "fileHash": "sha256-b6aeefc2f134a7fa2cda32bceb4f894c415f29429be312f6281ed3a6b19d363f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 330962,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "Upornia",
+        "description": "Upornia (upornia.tube) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Upornia.cs3",
+        "name": "Upornia"
     }
 ]

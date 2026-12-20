@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=analdin.com&sz=128",
-        "fileHash": "sha256-64c05b4fea57e2b7f23686397911e24166170d146fec58f0f205ce90c5d04965",
+        "fileHash": "sha256-4f51aa5a0f6a48dd397c1968c57d36a44b7c69e5d96952666079c492e9b0eb23",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331230,
+        "fileSize": 331518,
         "status": 1,
         "language": "en",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28001,
+        "version": 28003,
         "internalName": "Analdin",
         "description": "Analdin (analdin.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Analdin.cs3",

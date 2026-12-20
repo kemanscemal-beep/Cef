@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/?q={query}",
@@ -90,7 +90,7 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": [],
+    "prefer": ["m.pornoreka.info"],
     "only": false,
     "headers": null,
     "chain": null,

@@ -103,5 +103,26 @@
         "description": "Upornia (upornia.tube) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Upornia.cs3",
         "name": "Upornia"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=vkfilmizlehd.net&sz=128",
+        "fileHash": "sha256-a6778917e68a61d2bfe538a0420bb6c0eb4970ef50ba972520dcf6ca0726d412",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 331199,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "Vkfilmizlehd",
+        "description": "Vkfilmizlehd (vkfilmizlehd.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Vkfilmizlehd.cs3",
+        "name": "Vkfilmizlehd"
     }
 ]

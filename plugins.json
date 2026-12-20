@@ -42,27 +42,6 @@
         "name": "M"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=m.drtuber.mobi&sz=128",
-        "fileHash": "sha256-6f0a9b7e16f87306121da3c2edb0d842c482cc52af00ebe83933520cc8890ca4",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331041,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28002,
-        "internalName": "M2",
-        "description": "M 2 (m.drtuber.mobi) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/M2.cs3",
-        "name": "M2"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-080dc4df2632acea53359bb8df24ccffa766ad4fe6cecc2d10235df69c5264f8",
         "apiVersion": 1,

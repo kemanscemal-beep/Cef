@@ -61,5 +61,26 @@
         "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam.cs3",
         "name": "Tizam"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=trahkino.me&sz=128",
+        "fileHash": "sha256-a9e8443bf5a81dda9ed432e3ed977479dd254c5f5578ba86bd4e437a023ccf73",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 331404,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "TrahKino",
+        "description": "TrahKino (trahkino.me) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/TrahKino.cs3",
+        "name": "TrahKino"
     }
 ]

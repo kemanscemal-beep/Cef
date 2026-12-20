@@ -27,20 +27,20 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "analdin",
-      "name": "Analdin",
-      "description": "analdin.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.3",
+      "id": "m2",
+      "name": "M 2",
+      "description": "m.drtuber.mobi — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/analdin.js",
+      "filename": "providers/m2.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=analdin.com&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=m.drtuber.mobi&sz=128",
       "contentLanguage": [
-        "en"
+        "tr"
       ],
       "formats": [
         "m3u8",

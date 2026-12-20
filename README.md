@@ -11,7 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 
 ## Siteler
 - **AllClassic.porn** — https://allclassic.porn
-- **Analdin** — https://www.analdin.com
+- **M 2** — https://m.drtuber.mobi
 - **SEXTB.NET** — https://m.pornoreka.info
 - **M** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu

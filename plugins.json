@@ -43,10 +43,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=yesporn.vip&sz=128",
-        "fileHash": "sha256-c2a74066c859e6247b56bcb9fda90d4c468a202c082460466e879551de0b83a3",
+        "fileHash": "sha256-4f4ecd9d239f3fd51fc9627a8593537288b16b3f591762b6ddc9ffe7b128f099",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331527,
+        "fileSize": 331614,
         "status": 1,
         "language": "en",
         "authors": [
@@ -56,7 +56,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28001,
+        "version": 28002,
         "internalName": "YESPORNVIP",
         "description": "YESPORNVIP (yesporn.vip) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/YESPORNVIP.cs3",

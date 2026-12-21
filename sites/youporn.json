@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/?query={query}",
@@ -63,9 +63,15 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "pix-cdn77.ypncdn.com",
+      "pix-cdn77.t8cdn.com",
+      "ev-ph.ypncdn.com",
+      "evtubescms.phncdn.com",
+      "em-h-ph.ypncdn.com"
+    ],
     "ajax": [],
-    "prefer": [],
+    "prefer": ["em-h-ph.ypncdn.com", "ev-ph.ypncdn.com", "pix-cdn77.ypncdn.com"],
     "only": false,
     "headers": null,
     "chain": null,

@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "id": "allclassicporn",
-  "name": "AllClassic.porn",
-  "mainUrl": "https://allclassic.porn",
+  "id": "cat3movie",
+  "name": "Cat3Movie",
+  "mainUrl": "https://cat3movie.org",
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
   "version": 1,
   "headers": {},
   "search": {
-    "url": "{mainUrl}/search/?q={query}",
+    "url": "{mainUrl}/?s={query}",
     "method": "GET",
     "body": null,
-    "item": "a.item.th",
-    "title": "img@alt || a@text || @text",
-    "href": "@href",
-    "poster": "img@src",
+    "item": "article.thumb, div.halim-item",
+    "title": "h2.entry-title@text || p.entry-title@text || a@title",
+    "href": "a@href",
+    "poster": "img@data-src || img@data-lazy-src || img@data-original || img@src",
     "year": null,
     "base": null,
     "itemUrl": null,
@@ -29,68 +29,73 @@
       "item": null
     },
     {
-      "name": "Watching right now",
+      "name": "Random Movies",
       "url": "{mainUrl}/",
-      "item": "#list_videos_most_popular_videos a.item.th"
+      "item": "div.wrap-slider article.grid-item.thumb"
     },
     {
-      "name": "Top Rated Vintage Videos This Week",
-      "url": "{mainUrl}/",
-      "item": "#list_videos_recommended_videos a.item.th"
-    },
-    {
-      "name": "Latest retro videos: Filter by duration:",
-      "url": "{mainUrl}/",
-      "item": "#list_videos_most_recent_videos a.item.th"
-    },
-    {
-      "name": "Best Vintage Porn",
-      "url": "{mainUrl}/best/",
+      "name": "Action",
+      "url": "{mainUrl}/action/page/{page}/",
       "item": null
     },
     {
-      "name": "Most Popular Classic",
-      "url": "{mainUrl}/most-popular/",
+      "name": "Adventure",
+      "url": "{mainUrl}/adventure/page/{page}/",
       "item": null
     },
     {
-      "name": "Most Favorited Videos",
-      "url": "{mainUrl}/most-favourited/",
+      "name": "Animation",
+      "url": "{mainUrl}/animation/page/{page}/",
       "item": null
     },
     {
-      "name": "Most Commented",
-      "url": "{mainUrl}/most-commented/",
+      "name": "Asian",
+      "url": "{mainUrl}/asian/page/{page}/",
       "item": null
     },
     {
-      "name": "Categories",
-      "url": "{mainUrl}/categories/",
+      "name": "Asian Erotica",
+      "url": "{mainUrl}/asian-erotica/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Classic Erotica",
+      "url": "{mainUrl}/classic-erotica/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Classic Porn",
+      "url": "{mainUrl}/classic-porn/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Comedy",
+      "url": "{mainUrl}/comedy/page/{page}/",
       "item": null
     }
   ],
   "load": {
-    "title": "h1@text || meta[property=og:title]@content || title@text",
+    "title": "h1.entry-title@text || h1@text",
     "poster": "meta[property=og:image]@content",
-    "plot": "meta[property=og:description]@content || [itemprop=description]@text || meta[name=description]@content",
-    "year": "[class*=year]@text~~((?:19|20)\\d{2})",
-    "tags": null,
+    "plot": "div.entry-content@text || div.video-item.halim-entry-box article@text",
+    "year": null,
+    "tags": "p.category a@text",
     "episodes": null,
     "rating": null,
     "duration": null,
-    "actors": null,
+    "actors": "p.actors a@text",
     "trailer": null,
     "background": null,
     "url": null,
     "recommendations": {
-      "item": "div.block-toggable.screenshots-toggable.video-screenshots-container > a.th",
-      "title": "a@text || @text",
-      "href": "@href",
-      "poster": "img@src"
+      "item": "div.owl-carousel.owl-theme.related-film > article.grid-item.thumb",
+      "title": "a@title || h2@text || [class*=title]@text",
+      "href": "a@href",
+      "poster": "img@data-src"
     }
   },
   "links": {
-    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src || div#halim-player iframe@src || div.halim-player-wrapper iframe@src",
     "alternatives": null,
     "videoRegex": [
       "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",

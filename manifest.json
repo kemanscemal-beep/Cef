@@ -27,6 +27,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "fulleroticmovies",
+      "name": "Fulleroticmovies",
+      "description": "fulleroticmovies.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "Cefko-35",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fulleroticmovies.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fulleroticmovies.net&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "porngrey",
       "name": "PORNGREY",
       "description": "porngrey.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",

@@ -10,7 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/kemanscemal-be
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/manifest.json`
 
 ## Siteler
-- **AllClassic.porn** — https://allclassic.porn
+- **Cat3Movie** — https://cat3movie.org
 - **SEXTB.NET** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu
 

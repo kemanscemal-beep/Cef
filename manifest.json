@@ -5,18 +5,18 @@
   "author": "Cefko-35",
   "scrapers": [
     {
-      "id": "allclassicporn",
-      "name": "AllClassic.porn",
-      "description": "allclassic.porn — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "id": "cat3movie",
+      "name": "Cat3Movie",
+      "description": "cat3movie.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
       "version": "28.0.1",
       "author": "Cefko-35",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/allclassicporn.js",
+      "filename": "providers/cat3movie.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=allclassic.porn&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=cat3movie.org&sz=128",
       "contentLanguage": [
         "en"
       ],

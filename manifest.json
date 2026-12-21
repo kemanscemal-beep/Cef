@@ -1,6 +1,6 @@
 {
   "name": "Pêvek  Deneme",
-  "version": "2026.12.20",
+  "version": "2026.12.21",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "Cefko-35",
   "scrapers": [
@@ -17,6 +17,28 @@
       "filename": "providers/allclassicporn.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=allclassic.porn&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullerotic",
+      "name": "FULLEROTIC",
+      "description": "fullerotic.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "Cefko-35",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullerotic.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullerotic.com&sz=128",
       "contentLanguage": [
         "en"
       ],

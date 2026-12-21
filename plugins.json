@@ -40,5 +40,26 @@
         "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam.cs3",
         "name": "Tizam"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=yesporn.vip&sz=128",
+        "fileHash": "sha256-c2a74066c859e6247b56bcb9fda90d4c468a202c082460466e879551de0b83a3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
+        "fileSize": 331527,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cefko-35"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "YESPORNVIP",
+        "description": "YESPORNVIP (yesporn.vip) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/YESPORNVIP.cs3",
+        "name": "YESPORNVIP"
     }
 ]

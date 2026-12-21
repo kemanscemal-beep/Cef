@@ -1,26 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=cat3movie.org&sz=128",
-        "fileHash": "sha256-b7638bb5f237781536172cf939e136b6796de597a084bb96e3af8c37369a35f4",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331645,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28001,
-        "internalName": "Cat3Movie",
-        "description": "Cat3Movie (cat3movie.org) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Cat3Movie.cs3",
-        "name": "Cat3Movie"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=m.pornoreka.info&sz=128",
         "fileHash": "sha256-080dc4df2632acea53359bb8df24ccffa766ad4fe6cecc2d10235df69c5264f8",
         "apiVersion": 1,

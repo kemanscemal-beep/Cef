@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -103,9 +103,14 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "tsk652sb.cloudatacdn.com",
+      "imp.showkng.com",
+      "bysezejataos.com",
+      "my3cloud.com"
+    ],
     "ajax": [],
-    "prefer": [],
+    "prefer": ["my3cloud.com"],
     "only": false,
     "headers": null,
     "chain": null,

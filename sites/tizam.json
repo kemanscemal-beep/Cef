@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -107,7 +107,8 @@
       "tsk652sb.cloudatacdn.com",
       "imp.showkng.com",
       "bysezejataos.com",
-      "my3cloud.com"
+      "my3cloud.com",
+      "d790cxd.cloudatacdn.com"
     ],
     "ajax": [],
     "prefer": ["my3cloud.com"],

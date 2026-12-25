@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "id": "yespornvip",
-  "name": "YESPORNVIP",
-  "mainUrl": "https://yesporn.vip",
+  "id": "tube8",
+  "name": "Tube8",
+  "mainUrl": "https://www.tube8.com",
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 1,
   "headers": {},
   "search": {
-    "url": "{mainUrl}/search/?q={query}",
+    "url": "{mainUrl}/searches.html/?q={query}",
     "method": "GET",
     "body": null,
-    "item": "div.item.thumb.thumb_rel",
-    "title": "a@title || .title@text || [class*=title]@text",
+    "item": "article.js-pop.js_video-box.mobile.video-box",
+    "title": "[class*=title]@text || img@alt || a@text",
     "href": "a@href",
-    "poster": "img@data-original || img@src",
+    "poster": "img@data-src",
     "year": null,
     "base": null,
     "itemUrl": null,
@@ -25,29 +25,39 @@
   "mainPage": [
     {
       "name": "Son Eklenenler",
-      "url": "{mainUrl}/",
-      "item": null
+      "url": "{mainUrl}/page/{page}/",
+      "item": "div.tm_mostRecent_videos_section.video-box-list > article.js-pop.js_video-box.mobile.video-box"
     },
     {
-      "name": "For you",
-      "url": "{mainUrl}/",
-      "item": "#list_videos_home_feed div.item.thumb.thumb_rel"
+      "name": "Recommended",
+      "url": "{mainUrl}/suggestions.html/page/{page}/",
+      "item": "div.full-row-thumbs.video-box-list.video_listing > article.js-pop.js_video-box.mobile.video-box"
     },
     {
-      "name": "Trending this week",
-      "url": "{mainUrl}/",
-      "item": "#list_videos_home_trending div.item.thumb.thumb_rel"
+      "name": "Newest",
+      "url": "{mainUrl}/newest.html/page/{page}/",
+      "item": "article.js-pop.js_video-box.mobile.video-box"
     },
     {
-      "name": "Videos",
-      "url": "{mainUrl}/latest-updates/",
+      "name": "Top Rated",
+      "url": "{mainUrl}/top.html/page/{page}/",
+      "item": "article.js-pop.js_video-box.mobile.video-box"
+    },
+    {
+      "name": "Most Viewed",
+      "url": "{mainUrl}/mostviewed.html/page/{page}/",
+      "item": "article.js-pop.js_video-box.mobile.video-box"
+    },
+    {
+      "name": "Gay",
+      "url": "{mainUrl}/gay/page/{page}/",
       "item": null
     }
   ],
   "load": {
     "title": "h1@text || meta[property=og:title]@content || title@text",
     "poster": "meta[property=og:image]@content",
-    "plot": "meta[property=og:description]@content || .description@text || meta[name=description]@content",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
     "year": null,
     "tags": null,
     "episodes": null,
@@ -58,10 +68,10 @@
     "background": null,
     "url": null,
     "recommendations": {
-      "item": "div.thumbs.yp-vl.ysp-has.ysp-r > div.item.thumb.thumb_rel",
-      "title": "a@title || .title@text || [class*=title]@text",
+      "item": "article.js-pop.js_video-box.mobile.video-box",
+      "title": "[class*=title]@text || img@alt || a@text",
       "href": "a@href",
-      "poster": "img@data-original"
+      "poster": "img@data-src"
     }
   },
   "links": {
@@ -78,13 +88,9 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [
-      "xvacdn77.tsyndicate.com",
-      "cdn.kutajyxosicary.com",
-      "galleryn2.vcmdiawe.com"
-    ],
+    "capturedHosts": [],
     "ajax": [],
-    "prefer": ["yesporn.vip"],
+    "prefer": [],
     "only": false,
     "headers": null,
     "chain": null,

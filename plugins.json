@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tizam.icu&sz=128",
-        "fileHash": "sha256-237ebd593143ecbded1b88f0bef8c03deb3c3ad21f39b4a3d934199b006a5a69",
+        "fileHash": "sha256-57754333941bce5de8dc37c98a8bd8cec9c085167b45e116d807a559a616f36b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331761,
+        "fileSize": 331843,
         "status": 1,
         "language": "ru",
         "authors": [
@@ -35,31 +35,10 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28002,
+        "version": 28003,
         "internalName": "Tizam",
         "description": "Tizam (tizam.icu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tizam.cs3",
         "name": "Tizam"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=tube8.com&sz=128",
-        "fileHash": "sha256-c8189bd918814cffac7e57f4323065b4781323c789efd6a4c2bd6b8548e4e9cf",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331567,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Cefko-35"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 28002,
-        "internalName": "Tube8",
-        "description": "Tube8 (tube8.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tube8.cs3",
-        "name": "Tube8"
     }
 ]

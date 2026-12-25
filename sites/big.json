@@ -6,7 +6,7 @@
   "lang": "ru",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
@@ -63,7 +63,12 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["video4.tizam.cc", "cs09.roomgome.com", "tizam.cc"],
+    "capturedHosts": [
+      "video4.tizam.cc",
+      "cs09.roomgome.com",
+      "tizam.cc",
+      "cs10.roomgome.com"
+    ],
     "ajax": [],
     "prefer": ["tizam.cc", "video4.tizam.cc"],
     "only": false,

@@ -42,11 +42,11 @@
         "name": "Tizam"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=yesporn.vip&sz=128",
-        "fileHash": "sha256-4f4ecd9d239f3fd51fc9627a8593537288b16b3f591762b6ddc9ffe7b128f099",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tube8.com&sz=128",
+        "fileHash": "sha256-2e964f1e7ae6d74ac302708843114bacd0adb5bc4901ab5197856f4dac9735b7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331614,
+        "fileSize": 331487,
         "status": 1,
         "language": "en",
         "authors": [
@@ -56,10 +56,10 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28002,
-        "internalName": "YESPORNVIP",
-        "description": "YESPORNVIP (yesporn.vip) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/YESPORNVIP.cs3",
-        "name": "YESPORNVIP"
+        "version": 28001,
+        "internalName": "Tube8",
+        "description": "Tube8 (tube8.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tube8.cs3",
+        "name": "Tube8"
     }
 ]

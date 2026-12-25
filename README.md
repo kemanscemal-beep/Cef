@@ -12,5 +12,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 ## Siteler
 - **SEXTB.NET** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu
-- **YESPORNVIP** — https://yesporn.vip
+- **Tube8** — https://www.tube8.com
 

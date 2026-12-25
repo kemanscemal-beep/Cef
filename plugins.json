@@ -43,10 +43,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tube8.com&sz=128",
-        "fileHash": "sha256-2e964f1e7ae6d74ac302708843114bacd0adb5bc4901ab5197856f4dac9735b7",
+        "fileHash": "sha256-c8189bd918814cffac7e57f4323065b4781323c789efd6a4c2bd6b8548e4e9cf",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/Cef",
-        "fileSize": 331487,
+        "fileSize": 331567,
         "status": 1,
         "language": "en",
         "authors": [
@@ -56,7 +56,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 28001,
+        "version": 28002,
         "internalName": "Tube8",
         "description": "Tube8 (tube8.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/Cef/builds/Tube8.cs3",

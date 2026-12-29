@@ -1,14 +1,15 @@
 {
-  "builtAt": "2026-12-29T03:17:10.840Z",
+  "builtAt": "2026-12-29T03:23:31.439Z",
   "repo": "kemanscemal-beep/Cef",
-  "sites": 4,
+  "sites": 5,
   "bundles": 0,
   "cloudstreamModules": [
     "BIG",
     "FilmizleCH",
+    "Flixtivi",
     "SEXTBNET",
     "Tizam"
   ],
-  "nuvioProviders": 4,
+  "nuvioProviders": 5,
   "errors": []
 }

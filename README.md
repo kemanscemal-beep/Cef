@@ -12,6 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 ## Siteler
 - **BIG** — https://big.tizam.ru
 - **FilmizleCH** — https://filmizlech.net
+- **Flixtivi** — https://www.flixtivi.com
 - **SEXTB.NET** — https://m.pornoreka.info
 - **Tizam** — https://tizam.icu
 

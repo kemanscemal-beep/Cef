@@ -1,6 +1,6 @@
 {
   "name": "Pêvek  Deneme",
-  "version": "2026.12.25",
+  "version": "2026.12.29",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "Cefko-35",
   "scrapers": [
@@ -19,6 +19,28 @@
       "logo": "https://www.google.com/s2/favicons?domain=big.tizam.ru&sz=128",
       "contentLanguage": [
         "ru"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmizlech",
+      "name": "FilmizleCH",
+      "description": "filmizlech.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "Cefko-35",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmizlech.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmizlech.net&sz=128",
+      "contentLanguage": [
+        "tr"
       ],
       "formats": [
         "m3u8",
